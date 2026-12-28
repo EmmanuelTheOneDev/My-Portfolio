@@ -2,6 +2,8 @@
 
 Personal portfolio for **Emmanuel Oyewale**, Backend and Software Engineer (Java, Python, JavaScript), Lagos, Nigeria.
 
+Live: https://emmanuel-oyewale-portfolio.vercel.app
+
 ## Structure
 
 `Main/` contains a self-contained static site (HTML, CSS, vanilla JS, SVG favicon, portrait image) with no build step or runtime dependencies.
