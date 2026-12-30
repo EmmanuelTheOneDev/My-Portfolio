@@ -4,12 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Emmanuel Oyewale. Backend and software engineer. I build reliable systems and ship real products. Based in Lagos, Nigeria.">
-  <meta name="theme-color" content="#0b0b10">
+  <meta name="theme-color" content="#181225">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <title>Emmanuel Oyewale, Software Engineer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&family=DM+Mono:wght@400;500&family=Fredoka:wght@500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/type/rubik-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -310,9 +308,8 @@
 
         <div class="about-right reveal">
           <p class="about-lead">
-            I started with terminal programs and fell in love with the feeling of making something
-            that actually works. Today I build the systems behind the screen, APIs, relational data
-            and business logic, and I am just as comfortable shipping the interface on top.
+            I build the whole product, not one layer of it: APIs and data underneath,
+            the interface people touch on top. Then I test it until it holds.
           </p>
           <p class="about-copy">
             I am currently a <strong>Software Engineering Trainee at SemiColon Africa</strong> in Lagos,
@@ -364,107 +361,91 @@
         </p>
       </div>
 
-      <div class="toolkit-layout">
-        <aside class="toolkit-intro reveal">
-          <p class="toolkit-intro-copy">
-            Strong Java and Spring Boot foundations, backed by Python, JavaScript and modern React.
-            Every piece is tested, documented and built to be maintained.
-          </p>
-          <div class="toolkit-metrics">
-            <div class="toolkit-metric">
-              <span class="metric-value">200<span class="stat-accent">+</span></span>
-              <span class="metric-label">Automated tests</span>
-            </div>
-            <div class="toolkit-metric">
-              <span class="metric-value">85<span class="stat-accent">%+</span></span>
-              <span class="metric-label">Code coverage</span>
-            </div>
-            <div class="toolkit-metric">
-              <span class="metric-value">15<span class="stat-accent">+</span></span>
-              <span class="metric-label">Modules delivered</span>
-            </div>
+      <div class="toolkit-deck">
+        <div class="toolkit-stats reveal">
+          <div class="toolkit-stat">
+            <span class="stat-num" data-count="200">200<span class="stat-accent">+</span></span>
+            <span class="stat-label">Automated tests</span>
           </div>
-          <div class="toolkit-callout">
-            <span class="callout-label">CORE STACK</span>
-            <p>Java <span class="callout-dot">/</span> Spring Boot <span class="callout-dot">/</span> Python <span class="callout-dot">/</span> JavaScript <span class="callout-dot">/</span> React</p>
+          <div class="toolkit-stat">
+            <span class="stat-num" data-count="85">85<span class="stat-accent">%+</span></span>
+            <span class="stat-label">Code coverage</span>
           </div>
-        </aside>
+          <div class="toolkit-stat">
+            <span class="stat-num" data-count="15">15<span class="stat-accent">+</span></span>
+            <span class="stat-label">Modules delivered</span>
+          </div>
+          <div class="toolkit-stat">
+            <span class="stat-num" data-count="4">4</span>
+            <span class="stat-label">Live products</span>
+          </div>
+        </div>
 
-        <div class="toolkit-accordion reveal">
-          <div class="toolkit-row is-open">
-            <button class="toolkit-trigger" type="button" aria-expanded="true" aria-controls="tk-1">
-              <span class="toolkit-name">Backend and APIs</span>
-              <span class="toolkit-toggle" aria-hidden="true"></span>
-            </button>
-            <div class="toolkit-panel" id="tk-1">
-              <div class="toolkit-panel-inner">
-                <p>Where the real work happens. Clean layers, clear contracts, predictable behavior.</p>
-                <ul class="chip-list">
-                  <li>Java</li><li>Spring Boot</li><li>Spring Data JPA</li><li>RESTful APIs</li><li>Node.js</li><li>Express</li><li>Maven</li><li>Swagger / OpenAPI</li>
-                </ul>
-              </div>
+        <div class="toolkit-bento reveal">
+          <article class="kit-card kit-card--backend">
+            <div class="kit-card-head">
+              <span class="kit-index">01</span>
+              <span class="kit-glyph" aria-hidden="true">{ }</span>
             </div>
-          </div>
+            <h3 class="kit-title">Backend &amp; APIs</h3>
+            <p class="kit-copy">Clean layers, clear contracts, predictable behavior.</p>
+            <ul class="chip-list" aria-label="Backend technologies">
+              <li>Java</li><li>Spring Boot</li><li>Spring Data JPA</li><li>RESTful APIs</li><li>Node.js</li><li>Express</li><li>Maven</li><li>Swagger / OpenAPI</li>
+            </ul>
+            <span class="kit-spark" aria-hidden="true">&#10038;</span>
+          </article>
 
-          <div class="toolkit-row">
-            <button class="toolkit-trigger" type="button" aria-expanded="false" aria-controls="tk-2">
-              <span class="toolkit-name">Languages and Data</span>
-              <span class="toolkit-toggle" aria-hidden="true"></span>
-            </button>
-            <div class="toolkit-panel" id="tk-2">
-              <div class="toolkit-panel-inner">
-                <p>Typed logic, structured schemas and queries tuned for real workloads.</p>
-                <ul class="chip-list">
-                  <li>Java</li><li>Python</li><li>JavaScript ES6+</li><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>Relational schema design</li><li>Query optimization</li>
-                </ul>
-              </div>
+          <article class="kit-card kit-card--languages">
+            <div class="kit-card-head">
+              <span class="kit-index">02</span>
+              <span class="kit-glyph" aria-hidden="true">DB</span>
             </div>
-          </div>
+            <h3 class="kit-title">Languages &amp; Data</h3>
+            <p class="kit-copy">Typed logic, structured schemas and queries tuned for real workloads.</p>
+            <ul class="chip-list" aria-label="Languages and data">
+              <li>Java</li><li>Python</li><li>JavaScript ES6+</li><li>SQL</li><li>MySQL</li><li>PostgreSQL</li><li>Schema design</li><li>Query optimization</li>
+            </ul>
+            <span class="kit-spark" aria-hidden="true">&#10038;</span>
+          </article>
 
-          <div class="toolkit-row">
-            <button class="toolkit-trigger" type="button" aria-expanded="false" aria-controls="tk-3">
-              <span class="toolkit-name">Testing and QA</span>
-              <span class="toolkit-toggle" aria-hidden="true"></span>
-            </button>
-            <div class="toolkit-panel" id="tk-3">
-              <div class="toolkit-panel-inner">
-                <p>Tests written first. Edge cases handled before the happy path exists.</p>
-                <ul class="chip-list">
-                  <li>TDD</li><li>JUnit 5</li><li>Mockito</li><li>AssertJ</li><li>PyTest</li><li>Integration testing</li><li>Postman</li>
-                </ul>
-              </div>
+          <article class="kit-card kit-card--testing">
+            <div class="kit-card-head">
+              <span class="kit-index">03</span>
+              <span class="kit-glyph" aria-hidden="true">&#10003;</span>
             </div>
-          </div>
+            <h3 class="kit-title">Testing &amp; QA</h3>
+            <p class="kit-copy">Tests written first. Edge cases handled before the happy path exists.</p>
+            <ul class="chip-list" aria-label="Testing tools">
+              <li>TDD</li><li>JUnit 5</li><li>Mockito</li><li>AssertJ</li><li>PyTest</li><li>Integration testing</li><li>Postman</li>
+            </ul>
+            <span class="kit-spark" aria-hidden="true">&#10038;</span>
+          </article>
 
-          <div class="toolkit-row">
-            <button class="toolkit-trigger" type="button" aria-expanded="false" aria-controls="tk-4">
-              <span class="toolkit-name">Frontend and Web</span>
-              <span class="toolkit-toggle" aria-hidden="true"></span>
-            </button>
-            <div class="toolkit-panel" id="tk-4">
-              <div class="toolkit-panel-inner">
-                <p>Interfaces that earn the backend and hold up on every screen size.</p>
-                <ul class="chip-list">
-                  <li>React</li><li>Next.js</li><li>TypeScript</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li><li>DOM manipulation</li>
-                </ul>
-              </div>
+          <article class="kit-card kit-card--frontend">
+            <div class="kit-card-head">
+              <span class="kit-index">04</span>
+              <span class="kit-glyph" aria-hidden="true">&lt;/&gt;</span>
             </div>
-          </div>
+            <h3 class="kit-title">Frontend &amp; Web</h3>
+            <p class="kit-copy">Interfaces that earn the backend and hold up on every screen size.</p>
+            <ul class="chip-list" aria-label="Frontend technologies">
+              <li>React</li><li>Next.js</li><li>TypeScript</li><li>HTML5</li><li>CSS3</li><li>Responsive design</li><li>DOM manipulation</li>
+            </ul>
+            <span class="kit-spark" aria-hidden="true">&#10038;</span>
+          </article>
 
-          <div class="toolkit-row">
-            <button class="toolkit-trigger" type="button" aria-expanded="false" aria-controls="tk-5">
-              <span class="toolkit-name">Engineering Practice</span>
-              <span class="toolkit-toggle" aria-hidden="true"></span>
-            </button>
-            <div class="toolkit-panel" id="tk-5">
-              <div class="toolkit-panel-inner">
-                <p>How I work with teams and keep code readable six months later.</p>
-                <ul class="chip-list">
-                  <li>SOLID</li><li>Design patterns</li><li>Clean architecture</li><li>Git</li><li>Feature branching</li><li>Agile</li><li>Code reviews</li>
-                </ul>
-              </div>
+          <article class="kit-card kit-card--practice">
+            <div class="kit-card-head">
+              <span class="kit-index">05</span>
+              <span class="kit-glyph" aria-hidden="true">git</span>
             </div>
-          </div>
+            <h3 class="kit-title">Engineering Practice</h3>
+            <p class="kit-copy">How I work with teams and keep code readable six months later.</p>
+            <ul class="chip-list" aria-label="Engineering practices">
+              <li>SOLID</li><li>Design patterns</li><li>Clean architecture</li><li>Git</li><li>Feature branching</li><li>Agile</li><li>Code reviews</li>
+            </ul>
+            <span class="kit-spark" aria-hidden="true">&#10038;</span>
+          </article>
         </div>
       </div>
     </section>

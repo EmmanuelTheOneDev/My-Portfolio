@@ -106,22 +106,30 @@
     sections.forEach((s) => navObserver.observe(s));
   }
 
-  // Toolkit accordion
-  const toolkitRows = [...document.querySelectorAll('.toolkit-row')];
-  toolkitRows.forEach((row) => {
-    const trigger = row.querySelector('.toolkit-trigger');
-    trigger?.addEventListener('click', () => {
-      const wasOpen = row.classList.contains('is-open');
-      toolkitRows.forEach((r) => {
-        r.classList.remove('is-open');
-        r.querySelector('.toolkit-trigger')?.setAttribute('aria-expanded', 'false');
+  // Count-up stat numbers in the toolkit
+  const counters = [...document.querySelectorAll('[data-count]')];
+  if (counters.length && 'IntersectionObserver' in window && motionOn()) {
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        countObserver.unobserve(el);
+        const target = Number(el.dataset.count);
+        const suffix = el.querySelector('.stat-accent')?.outerHTML ?? '';
+        const duration = 1100;
+        const start = performance.now();
+        const tick = (now) => {
+          if (!motionOn()) { el.innerHTML = `${target}${suffix}`; return; }
+          const t = Math.min((now - start) / duration, 1);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.innerHTML = `${Math.round(target * eased)}${suffix}`;
+          if (t < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
       });
-      if (!wasOpen) {
-        row.classList.add('is-open');
-        trigger.setAttribute('aria-expanded', 'true');
-      }
-    });
-  });
+    }, { threshold: 0.6 });
+    counters.forEach((el) => countObserver.observe(el));
+  }
 
   // Magnetic buttons + tilt + spotlight (fine pointer + motion only)
   if (finePointer.matches && motionOn()) {

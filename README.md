@@ -12,6 +12,7 @@ Live: https://emmanuel-oyewale-portfolio.vercel.app
 - `Main/styles.css` — design tokens, responsive layout, CSS project cover mockups, motion
 - `Main/script.js` — scroll reveals, magnetic/tilt/spotlight interactions, route wipe, nav state, toolkit accordion, motion toggle
 - `Main/assets/emmanuel-professional.jpg` — professional studio portrait derived from `D:\Pictures\WhatsApp\WhatsApp Image 2025-09-19 at 03.15.31_9bffee1b.jpg` using AI foreground segmentation (U2-Net), dark studio backdrop replacement, color grading and a 4:5 head and shoulders crop.
+- `Main/assets/type/` — self-hosted Rubik (display and body) and IBM Plex Mono (code) woff2 files, no external font requests
 - `Main/favicon.svg` — EO mark
 
 ## Design sources
